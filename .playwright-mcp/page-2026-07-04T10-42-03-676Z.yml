@@ -1,0 +1,24 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e5]
+        - text: New York City open data · live via BigQuery
+      - heading "AskYourCity" [level=1] [ref=e9]
+      - paragraph [ref=e10]: Ask about your city in plain English. A multi-agent pipeline writes governed SQL, queries live open data, and hands back an answer, chart and recommendation — in seconds.
+    - generic [ref=e12]:
+      - textbox "e.g. Which wards had the most pothole complaints in 2020?" [ref=e13]
+      - button "Ask" [disabled] [ref=e14]:
+        - img [ref=e15]
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - img [ref=e19]
+        - text: Try one
+      - generic [ref=e22]:
+        - button "Top 10 most common 311 complaints in 2020" [ref=e23]
+        - button "Which borough had the most noise complaints in 2020?" [ref=e24]
+        - button "Average days to close a rodent complaint by borough" [ref=e25]
+        - button "Which ZIP codes had the most pedestrian injuries from crashes?" [ref=e26]
+        - button "Do boroughs with more complaints have lower median income?" [ref=e27]
+    - generic [ref=e28]: "Data: NYC 311 · NYC Collisions · US Census ACS via Google BigQuery public datasets. Answers are AI-generated — verify the SQL before acting."
+  - alert [ref=e29]

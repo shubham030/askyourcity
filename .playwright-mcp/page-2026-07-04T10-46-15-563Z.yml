@@ -1,0 +1,25 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - img [ref=e5]
+        - text: New York City open data · live via BigQuery
+      - heading "AskYourCity" [level=1] [ref=e9]
+      - paragraph [ref=e10]: Ask about your city in plain English. A multi-agent pipeline writes governed SQL, queries live open data, and hands back an answer, chart and recommendation — in seconds.
+    - generic [ref=e12]:
+      - textbox "e.g. Which wards had the most pothole complaints in 2020?" [active] [ref=e13]: Top 10 most common 311 complaints in 2020
+      - button "Ask" [disabled] [ref=e14]:
+        - img [ref=e15]
+    - generic [ref=e158]:
+      - paragraph [ref=e159]: "Working on: Top 10 most common 311 complaints in 2020"
+      - generic [ref=e160]:
+        - generic [ref=e163]: Planning
+        - generic [ref=e166]: Writing SQL
+        - generic [ref=e169]: Safety check
+        - generic [ref=e172]: Querying BigQuery
+        - generic [ref=e175]: Analyzing
+    - generic [ref=e28]: "Data: NYC 311 · NYC Collisions · US Census ACS via Google BigQuery public datasets. Answers are AI-generated — verify the SQL before acting."
+  - button "Open Next.js Dev Tools" [ref=e35] [cursor=pointer]:
+    - img [ref=e36]
+  - alert [ref=e29]
+  - generic [ref=e145]: BRONX

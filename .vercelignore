@@ -1,0 +1,6 @@
+.env*
+.gcp-key.json
+assets
+*.pptx
+*.pdf
+SUBMISSION.md

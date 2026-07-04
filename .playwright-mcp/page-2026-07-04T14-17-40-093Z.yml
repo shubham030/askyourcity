@@ -1,0 +1,25 @@
+- generic [active] [ref=f1e1]:
+  - main [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - img [ref=f1e5]
+        - text: New York City open data · live via BigQuery
+      - heading "AskYourCity" [level=1] [ref=f1e9]
+      - paragraph [ref=f1e10]: Ask about your city in plain English. A multi-agent pipeline writes governed SQL, queries live open data, and hands back an answer, chart and recommendation — in seconds.
+    - generic [ref=f1e12]:
+      - textbox "e.g. Which borough had the most noise complaints in 2020?" [ref=f1e13]
+      - button "Ask" [disabled] [ref=f1e14]:
+        - img [ref=f1e15]
+    - generic [ref=f1e17]:
+      - generic [ref=f1e18]:
+        - img [ref=f1e19]
+        - text: Try one
+      - generic [ref=f1e22]:
+        - button "Top 10 most common 311 complaints in 2020" [ref=f1e23]
+        - button "Which borough had the most noise complaints in 2020?" [ref=f1e24]
+        - button "Average days to close a rodent complaint by borough" [ref=f1e25]
+        - button "Which ZIP codes had the most pedestrian injuries from crashes?" [ref=f1e26]
+        - button "Do boroughs with more complaints have lower median income?" [ref=f1e27]
+    - generic [ref=f1e28]: "Data: NYC 311 · NYC Collisions · US Census ACS via Google BigQuery public datasets. Answers are AI-generated — verify the SQL before acting."
+  - button "Open Next.js Dev Tools" [ref=f1e34] [cursor=pointer]:
+    - img [ref=f1e35]

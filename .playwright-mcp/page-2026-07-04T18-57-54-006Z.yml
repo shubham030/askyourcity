@@ -1,0 +1,24 @@
+- generic [ref=f5e1]:
+  - main [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - img [ref=f5e5]
+        - text: New York City + India open data · live via BigQuery
+      - heading "AskYourCity" [level=1] [ref=f5e9]
+      - paragraph [ref=f5e10]: Ask about your city in plain English. A multi-agent pipeline writes governed SQL, queries live open data, and hands back an answer, chart and recommendation — in seconds.
+    - generic [ref=f5e12]:
+      - textbox "e.g. Which borough had the most noise complaints in 2020?" [active] [ref=f5e13]: Which Indian cities have the worst PM2.5 air quality?
+      - button "Ask" [disabled] [ref=f5e14]:
+        - img [ref=f5e15]
+    - generic [ref=f5e39]:
+      - paragraph [ref=f5e40]: "Working on: Which Indian cities have the worst PM2.5 air quality?"
+      - generic [ref=f5e41]:
+        - generic [ref=f5e44]: Planning
+        - generic [ref=f5e47]: Writing SQL
+        - generic [ref=f5e50]: Safety check
+        - generic [ref=f5e53]: Querying BigQuery
+        - generic [ref=f5e56]: Analyzing
+    - generic [ref=f5e28]: "Data: NYC 311 · NYC Collisions · US Census ACS · OpenAQ India air quality, via Google BigQuery public datasets. Answers are AI-generated — verify the SQL before acting."
+  - button "Open Next.js Dev Tools" [ref=f5e34] [cursor=pointer]:
+    - img [ref=f5e35]
+  - alert [ref=f5e38]
